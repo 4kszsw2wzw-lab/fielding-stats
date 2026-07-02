@@ -2,7 +2,7 @@
 
 A small command-line tool for calculating cricket fielding percentages.
 
-## Overiew
+## Overview
 
 Given the number of putouts, assists, and errors for a fielder, this tool
 computes their fielding percentage, a common metric used to evaluate
